@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-12-12T17:20:12+00:00",
+  "building_count": 5137,
+  "critical_count": 106,
+  "total_roof_area_m2": 1663120,
+  "by_use": {
+    "diger": 16,
+    "egitim": 56,
+    "ibadet": 25,
+    "ticari": 32,
+    "konut": 4983,
+    "saglik": 24,
+    "kamu": 1
+  },
+  "skipped": {
+    "small": 5,
+    "outside": 3518,
+    "geom": 0
+  },
+  "boundary_source": "bbox"
+}
